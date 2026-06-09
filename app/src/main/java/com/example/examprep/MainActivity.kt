@@ -5,10 +5,15 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import java.sql.Array
 
 class MainActivity : AppCompatActivity() {
     //Array to store days of weeks
     val days = arrayOf("Monday","Tuesday", "Wednesday","Thursday","Friday","Saturday","Sunday")
+    //Arrays for user input (minTem, maxTemp and weather conditions)
+    val minTemp = intArrayOf(7)
+    val maxTemp = intArrayOf(7)
+    val wConditions = Array (7) {""}
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
